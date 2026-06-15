@@ -1,0 +1,26 @@
+@KeyedDependencyInjection.Api_HostAddress = http://localhost:5084
+
+GET {{KeyedDependencyInjection.Api_HostAddress}}/api/traditional/report?format=pdf
+Accept: application/json
+
+###
+
+GET {{KeyedDependencyInjection.Api_HostAddress}}/api/keyed/email
+Accept: application/json
+
+###
+
+GET {{KeyedDependencyInjection.Api_HostAddress}}/api/keyed/sms
+Accept: application/json
+
+###
+
+GET {{KeyedDependencyInjection.Api_HostAddress}}/api/keyed/push
+Accept: application/json
+
+###
+
+GET {{KeyedDependencyInjection.Api_HostAddress}}/api/dynamickeyed/send?provider=push
+Accept: application/json
+
+###
